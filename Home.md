@@ -1,2 +1,2 @@
 Mobile Application Development:
-This Wiki will be used to document my work and progress throughout the Mobile Application Development course. It will include information related to Android development, development tools, and other concepts covered throughout the course.
+This Wiki will be used to document my work and progress throughout the Mobile Application Development course.
