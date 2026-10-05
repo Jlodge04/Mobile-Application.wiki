@@ -72,4 +72,50 @@ Google Developers. (2019). Meet Android Studio  |  Android Developers. Android D
 
 Hello World - GitHub Docs. (2026). GitHub Docs. https://docs.github.com/en/get-started/using-github/hello-world 
 
- 
+ ## VIII. Project Update
+
+During this module, I continued the development of the GymTrack mobile application. The project has progressed from the initial planning stage into the design and development stage. I reviewed the application design, updated the project documentation, and continued planning the features that will be included in the final application.
+
+### Changes Made
+
+- Updated the GymTrack project documentation.
+- Continued development of the application's design.
+- Reviewed and improved the GymTrack wireframes.
+- Continued planning the workout tracking and progress tracking features.
+- Updated the GitHub Wiki to reflect the current progress of the project.
+- Prepared the project for continued development toward the final application.
+
+## IX. Version Changelog
+
+### Version 0.1 - Initial Planning
+- Selected GymTrack as the mobile application project.
+- Identified the problem the application will address.
+- Identified Android as the application's platform.
+- Created the initial project outline.
+
+### Version 0.2 - Design and Wireframes
+- Created wireframes for the GymTrack application.
+- Designed the main application screens.
+- Planned navigation between the application's screens.
+- Developed plans for workout and progress tracking.
+
+### Version 0.3 - Current Update
+- Reviewed and updated the project outline.
+- Improved the application design and documentation.
+- Continued development planning for GymTrack.
+- Updated the GitHub Wiki and README.
+- Prepared the project for the next stage of development.
+
+### Version 0.4 - Future Update
+- Continue developing GymTrack in Android Studio.
+- Implement additional application functionality.
+- Connect application features with stored workout information.
+- Test the application and correct errors.
+- Improve the user interface based on testing.
+
+### Version 1.0 - Planned Final Release
+- Complete all major GymTrack features.
+- Perform final application testing.
+- Correct remaining errors.
+- Complete the project documentation.
+- Prepare the final program for Module 8.
