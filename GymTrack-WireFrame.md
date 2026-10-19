@@ -1,3 +1,16 @@
+## Final Design Update
+
+The original wireframes proposed multiple screens. The completed GymTrack version combines exercise entry and workout history on one screen.
+
+The final screen includes:
+- A welcome heading and GymTrack logo.
+- Fields for exercise name, sets, repetitions, and weight.
+- Save Exercise and Clear Fields buttons.
+- Status and motivational messages.
+- A workout history list.
+- An interactive canvas showing the saved entry count.
+
+Separate screens and progress charts remain future improvements. The wireframes below document the original design.
 # GymTrack Wireframe
 
 This wireframe shows the initial layout for the GymTrack Android application.
