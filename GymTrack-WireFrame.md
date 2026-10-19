@@ -10,7 +10,11 @@ The final screen includes:
 - A workout history list.
 - An interactive canvas showing the saved entry count.
 
+### Completed GymTrack App
+<img width="660" height="1434" alt="Gymtrack app final" src="https://github.com/user-attachments/assets/1dbeb7a3-f545-42b1-8691-e2f1485717e9" />
+
 Separate screens and progress charts remain future improvements. The wireframes below document the original design.
+
 # GymTrack Wireframe
 
 This wireframe shows the initial layout for the GymTrack Android application.
