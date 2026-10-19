@@ -1,44 +1,80 @@
 # App Design and Development
 
-App design is an important part of application development because it determines how users interact with an app. A good design should make an application easy to understand, navigate, and use.
+GymTrack was designed to help users enter exercise information and review saved workout entries. The completed application was built using MIT App Inventor.
 
-For the GymTrack application, the design process helps determine how users will navigate between screens, record workouts, and track their progress.
 ## Importance of App Design
 
-Good app design focuses on the needs of the user. Developers should make navigation simple, organize information clearly, and make important features easy to find.
+GymTrack groups related information together so users can enter an exercise, save it, and review their history on the same screen.
 
-Planning the design before development can also help identify problems before coding begins. This allows developers to make changes before spending time building the final application.
+The design includes descriptive input hints, clearly named buttons, validation messages, and confirmation feedback.
+
 ## Who, What, When, Where, How, and Why
 
-Understanding these questions can help developers create an application that meets the needs of its users.
+**Who:** GymTrack is designed for people who want to keep a record of their exercises.
 
-**Who:** GymTrack is designed for people who want to record and monitor their workouts.
+**What:** Users record exercise names, sets, repetitions, and weight. Saved entries include the date and time.
 
-**What:** GymTrack allows users to record exercises, sets, repetitions, and weight while tracking their progress.
+**When:** Users can enter information before, during, or after exercising.
 
-**When:** Users can use GymTrack before, during, or after a workout.
+**Where:** GymTrack can be used at a gym, at home, or wherever someone exercises.
 
-**Where:** GymTrack can be used at a gym, at home, or anywhere someone exercises.
+**How:** Users enter information into four fields and tap Save Exercise. Saved entries appear in Workout History.
 
-**How:** Users interact with buttons and different screens to enter workout information and view their progress.
+**Why:** GymTrack keeps exercise information organized so users can review what they did during previous workouts.
 
-**Why:** GymTrack provides users with an organized way to record their workouts and monitor their progress.
-## Wireframes
+## Wireframes and Design Changes
 
-A wireframe is a visual representation of an application's interface before the application is fully developed. Wireframes act as a blueprint by showing where buttons, text, navigation, images, and other elements will be located.
+The original wireframes proposed multiple screens for workout entry, history, and progress.
 
-Creating wireframes allows developers to test different layouts and identify possible usability problems before coding begins. For GymTrack, wireframes were used to plan the layout and navigation of the application.
+The implemented version combines exercise entry and history on one screen. Separate screens and progress charts remain future improvements.
 
-The GymTrack wireframes can be viewed on the **GymTrack Wireframe** page of this Wiki.
-## Applying Design Concepts to GymTrack
+The GymTrack WireFrame page contains the original wireframes, a final design update, and a screenshot of the completed application.
 
-The GymTrack interface is designed to make it easy for users to move between important features. Users can access their workouts, record exercise information, and review their progress through clearly organized screens.
+## Final Screen Layout
 
-Each screen has a specific purpose so users are not overwhelmed with unnecessary information. The wireframes helped determine where important elements should be placed and how users would navigate through the application.
-## References
+The interface includes:
 
-Babich, N. (2018). *Android app design*. Mockplus.  
-https://www.mockplus.com/blog/post/android-app-design
+- A welcome heading and GymTrack logo.
+- Exercise name, sets, repetitions, and weight fields.
+- Save Exercise and Clear Fields buttons.
+- A status label for confirmation and motivational messages.
+- A Workout History list.
+- An interactive canvas displaying the number of saved entries.
 
-Google. (n.d.). *Design guidelines*. Google for Developers.  
-https://developers.google.com/assistant/interactivecanvas/design
+A horizontal arrangement places the two buttons beside each other. The screen supports scrolling.
+
+## Application Behavior
+
+The Save Exercise button checks for missing fields and invalid values before saving an entry.
+
+A successful save updates the history, plays a confirmation sound, clears the input fields, and displays a confirmation message.
+
+Clear Fields resets the inputs without deleting saved history.
+
+Touching the canvas draws a small circle at the touch location. Shaking the phone displays a motivational message.
+
+## Data Storage and Programming
+
+TinyDB stores the workout history locally on the device. The application retrieves the stored list when the screen initializes.
+
+A global workouts variable holds the exercise entries. The RefreshHistory and ClearFields procedures organize reusable actions.
+
+Event handlers respond to button clicks, screen initialization, canvas touches, and phone shaking. The canvas touch handler uses the event's x and y arguments to position the circle.
+
+## Testing and Design Improvements
+
+The application was tested on an iPhone through MIT AI2 Companion.
+
+Testing covered saving exercises, missing-field warnings, invalid-value warnings, clearing inputs, multiple entries, sound feedback, canvas interaction, and the shake message.
+
+After reviewing the app on the phone, the button widths and history text size were adjusted to improve readability.
+
+An Android APK and an editable AIA project were exported after testing. The APK has not been tested as an installed Android application.
+
+## Future Improvements
+
+- Edit and delete individual saved entries.
+- Add separate screens for entry and history.
+- Display progress charts.
+- Explore optional cloud backup.
+- Test the installed APK on an Android device.
